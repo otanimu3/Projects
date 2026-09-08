@@ -22,10 +22,7 @@ GT honor code violation.
   		  	   		 		  			  		 			     			  	 
 -----do not edit anything above this line---  		  	   		 		  			  		 			     			  	 
   		  	   		 		  			  		 			     			  	 
-Student Name: Omar Tanimu (replace with your name)  		  	   		 		  			  		 			     			  	 
-GT User ID: otanimu3 (replace with your User ID)  		  	   		 		  			  		 			     			  	 
-GT ID: 904185947 (replace with your GT ID)  		  	   		 		  			  		 			     			  	 
-"""  		  	   		 		  			  		 			     			  	 
+		  	   		 		  			  		 			     			  	  		  	   		 		  			  		 			     			  	 
   		  	   		 		  			  		 			     			  	 
 import random as rand  		  	   		 		  			  		 			     			  	 
   		  	   		 		  			  		 			     			  	 
